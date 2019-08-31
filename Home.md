@@ -1,8 +1,5 @@
 Welcome to the macStat wiki!
 
-# macStat
-
-
 # Overview
 A Mac menu bar tool that shows the state of various checks on the system.
 
