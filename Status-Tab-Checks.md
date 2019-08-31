@@ -1,5 +1,6 @@
 ## Status Tab
 
+
 The status tab displays information regarding your laptop’s compliance, certificate, and network status. Each check runs commands in the background and returns text responses to describe the laptop’s current status. The macStat app runs eight checks which verify that your laptop is configured and working properly, reference the list below: 
 
 - Software Updates
